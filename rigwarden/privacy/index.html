@@ -1,0 +1,45 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><link rel="stylesheet" href="/style.css"><title>RigWarden Privacy Policy</title></head><body><main><header><a href="/rigwarden/">RigWarden</a><nav><a href="/rigwarden/support/">Support</a><a href="/rigwarden/privacy/">Privacy</a></nav></header>
+<h1>Privacy Policy</h1>
+<p class="muted">Last updated: December 17, 2026</p>
+<p>RigWarden is an iPhone app for people who rent out their mining rigs on Mining Rig Rentals (MRR). It has no ads, no analytics and no tracking. The developer doesn't run a server and never receives your data.</p>
+
+<h2>What stays with you</h2>
+<ul>
+<li><strong>Your MRR API key and secret</strong> are stored in the iOS Keychain on your iPhone, marked “this device only”, so they are not in backups and don't move to a new phone. They are never written to a file, a log or your iCloud. The key is sent to MRR with each request. The secret is used on your iPhone to sign requests and is never sent.</li>
+<li><strong>Face ID.</strong> Before a withdrawal is requested, the app asks iOS to confirm it is you. iOS does the check; the app only learns whether it passed.</li>
+<li><strong>Cached account data</strong> (rigs, rentals, balances and earnings as last fetched), alert settings, price history and your per-rig electricity costs are stored on your iPhone.</li>
+<li><strong>Notifications</strong> are created on your iPhone. The app checks MRR in the background to decide whether to send one. Nothing goes through a push server.</li>
+<li><strong>Widget.</strong> A small summary (rigs rented, hashrate, today's earnings) is shared with the RigWarden widget on the same iPhone.</li>
+<li><strong>Exports.</strong> CSV files you export (earnings, tax report) are created on your iPhone and go only where you send them with the share sheet.</li>
+</ul>
+
+<h2>What is sent to other services</h2>
+<table>
+<tr><th>Service</th><th>What is sent</th><th>Why</th></tr>
+<tr><td>Mining Rig Rentals (miningrigrentals.com)</td><td>Your API key, a signature, and the request itself: reading your rigs, rentals, balances, transactions, pools and messages, and any change you make (prices, availability, pool settings, withdrawal requests). Pool addresses, logins and passwords you enter for pools are sent to MRR to be saved there.</td><td>This is the service the app is a client for. Your MRR account and its own privacy policy apply to this data.</td></tr>
+<tr><td>CoinGecko (coingecko.com)</td><td>Coin identifiers and, for the tax report, a date range</td><td>Exchange rates and historical prices. No account details are sent.</td></tr>
+<tr><td>Kraken (kraken.com, public market data)</td><td>Trading pair names and, for the tax report, a date range</td><td>Exchange rates and historical prices. No account details are sent.</td></tr>
+</table>
+<p>Like any website, these services can see your IP address when your iPhone contacts them. Their own privacy policies apply to that.</p>
+
+<h2>iCloud</h2>
+<p>If you are signed in to iCloud, a few preferences are backed up to <strong>your own iCloud</strong> using iCloud key-value storage: which rigs are hidden, how they are sorted, which alerts are on, and your per-rig electricity costs. Apple stores this; the developer can't see it. Your API key and secret are never included.</p>
+
+<h2>No tracking</h2>
+<p>RigWarden contains no advertising, analytics or crash-reporting code and no third-party SDKs, and does not track you across other companies' apps or websites.</p>
+
+<h2>Children</h2>
+<p>RigWarden is not directed at children and does not knowingly collect personal information from anyone, including children.</p>
+
+<h2>Deleting your data</h2>
+<ul>
+<li><strong>Sign out</strong> (Settings → Sign out) removes your API keys and the cached account data and widget data from your iPhone.</li>
+<li><strong>Delete the app</strong> to remove everything else stored on the iPhone.</li>
+<li>Rig, rental and withdrawal data live at MRR, not in this app. Manage or delete them, or revoke the API key, on miningrigrentals.com.</li>
+<li>The preferences backed up to iCloud remain in your iCloud account after you delete the app. They contain no keys or account data. Apple controls that storage; you can remove it from your iCloud storage settings if it is listed there.</li>
+</ul>
+
+<h2>Changes and contact</h2>
+<p>If this policy changes, the new version will be posted at this address with a new date. For questions, email <a href="mailto:paddy.turbot7c@icloud.com">paddy.turbot7c@icloud.com</a> or visit the <a href="/rigwarden/support/">support page</a>.</p>
+<footer>RigWarden is an independent app and is not affiliated with or endorsed by Mining Rig Rentals, CoinGecko or Kraken.</footer>
+</main></body></html>
